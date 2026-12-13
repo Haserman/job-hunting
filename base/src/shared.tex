@@ -1,0 +1,47 @@
+\ifdefined\researchversion\documentclass[11pt,a4paper]{article}\else\documentclass[12pt,a4paper]{article}\fi
+\usepackage[margin=19mm,top=17mm,bottom=17mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,xcolor}
+\definecolor{ink}{HTML}{16344B}
+\definecolor{sea}{HTML}{006565}
+\usepackage[colorlinks,urlcolor=sea,pdfauthor={Harry Yendle},pdftitle={Harry Yendle | Resume}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright\raggedbottom
+\renewcommand{\familydefault}{\sfdefault}
+\linespread{1.09}
+\newcommand{\name}{%
+{\Huge\bfseries\color{ink}Harry Yendle}\par\vspace{5pt}
+Sydney, NSW\quad|\quad 0491 128 066\quad|\quad
+\href{https://github.com/Haserman}{github.com/Haserman}\par\vspace{10pt}}
+\newcommand{\head}[1]{\par\addvspace{13pt}{\large\bfseries\color{sea}#1\par\vspace{2pt}\hrule height .55pt}\vspace{6pt}}
+\newcommand{\role}[3]{\par\addvspace{8pt}{\bfseries\color{ink}#1\hfill\mbox{#3}\par}#2\par}
+\newcommand{\point}[1]{\par\vspace{4pt}\hangindent=1.25em\makebox[1.25em][l]{\textcolor{sea}{\textbullet}}#1\par}
+\newcommand{\nextpage}{\newpage{\color{ink}\bfseries Harry Yendle\hfill 2}\par}
+\newcommand{\degree}{\head{Education}
+\textbf{Bachelor of Data Science}, Western Sydney University\par
+Requirements completed November 2026 \quad GPA 6.375/7 \quad 240/240 credit points\par}
+\newcommand{\operations}{\head{Professional experience}
+\role{Hogarth Australia}{Regional Facilities Manager}{Aug 2022--Dec 2023}
+\point{Led a \$1 million Melbourne office fit-out from requirements through delivery. Turned employee survey findings and stakeholder input into a specification, negotiated commercial terms and coordinated contractors.}
+\point{Analysed historical spending, procurement and logistics to forecast capital and operating expenditure.}
+\role{Alteryx}{Regional Office Manager}{May 2021--Aug 2022}
+\point{Prepared financial and operational analyses to guide resourcing decisions, forecasts and regional office planning.}}
+\newcommand{\scholar}{\role{Western Sydney University}{Summer Research Scholar}{Nov 2024--Feb 2025}
+\point{Built a workflow to retrieve and standardise public scientific measurements for comparison with a laboratory mouse study.}
+\point{Explored high-dimensional data using PCA and t-SNE. Trained and evaluated random forest classifiers, then applied the same approach to the lab data and observed similar separation between healthy and disease groups.}}
+\newcommand{\team}{\role{Western Sydney Orbital}{Student team member, data science}{Current}
+\point{Lead data analysis and guide machine learning experiments. Help teammates decide what to measure and work through model design and the mathematics of backpropagation.}}
+\newcommand{\spaceProject}{\role{Western Sydney Orbital}{Space Teams Pro competition project \enspace|\enspace Sole data scientist}{2026}
+\point{Set testing priorities for a two-week sprint, balancing training and simulation time against the value of trying new methods or refining existing controllers.}
+\point{Built an automated Python test harness to measure mission completion, collision damage, fuel use, runtime and score on identical scenarios. Across 22 matched seeds, updated MPPI reached the destination in 18 runs and upstream Polyfit in 8.}
+\point{Traced apparent movement of stationary obstacles to a radar timing error. Proposed reconstructing each reading using the spacecraft position at the original observation time.}
+\point{Helped the team prioritise safety over the higher scores a faster, more fuel-efficient alternative earned on successful runs.}}
+\newcommand{\capProject}{\role{Western Sydney University}{Capstone project \enspace|\enspace Event-based star detection and localisation}{Aug--Nov 2026}}
+\newcommand{\pipeline}{\point{Designed a pipeline to address a shortage of labelled event-camera data. Implemented all stages after Pasindu Ranasinghe's data loader, generating synthetic event streams and time-aligned star centroid labels from astronomical FITS images.}}
+\newcommand{\metrics}{\point{The team's full-data U-Net led on held-out synthetic data with detection F1 of 0.927 and matched per-axis localisation RMSE of 0.135 pixels. The smaller CNN had the highest observed correct-solve rate among the models in a separate plate-solving test.}}
+\newcommand{\prob}{\role{\href{https://github.com/Haserman/Prob_Decision_Sim}{Probabilistic Decision Simulator}}{Built a Python prototype that updates beliefs using Bayesian inference and ranks actions under uncertainty using a transition model, rewards and Monte Carlo rollouts. Included a runnable demo and unit tests.}{}}
+\newcommand{\fuel}{\role{NSW fuel price forecasting}{Cleaned and standardised more than 500,000 historical price records for forecasting. Matched station addresses to recover missing station identifiers.}{}}
+\newcommand{\radar}{\point{Built a synthetic radar simulator in Python with seeded measurement noise, observation streams, ground truth and tests. Created offline tools so teammates could iterate outside the Windows simulator.}}
